@@ -1,1 +1,1 @@
-https://ipaq-flow-mls-button.trycloudflare.com
+https://api.trycloudflare.com
