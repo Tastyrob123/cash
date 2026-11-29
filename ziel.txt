@@ -1,1 +1,1 @@
-https://hence-tag-fighters-yea.trycloudflare.com
+https://api.trycloudflare.com
