@@ -1,1 +1,1 @@
-https://evaluation-app-relates-complex.trycloudflare.com
+https://api.trycloudflare.com
