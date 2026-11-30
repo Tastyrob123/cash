@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://located-medical-variable-retail.trycloudflare.com
