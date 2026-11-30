@@ -1,1 +1,1 @@
-https://conclude-committees-load-dakota.trycloudflare.com
+https://api.trycloudflare.com
