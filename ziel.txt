@@ -1,1 +1,1 @@
-https://customise-achievement-brief-spice.trycloudflare.com
+https://api.trycloudflare.com
