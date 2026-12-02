@@ -1,1 +1,1 @@
-https://dried-seem-classification-once.trycloudflare.com
+https://api.trycloudflare.com
