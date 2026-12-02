@@ -1,1 +1,1 @@
-https://promo-conservative-adapter-dat.trycloudflare.com
+https://api.trycloudflare.com
