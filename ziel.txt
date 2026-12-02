@@ -1,1 +1,1 @@
-https://listings-awards-athletics-tablets.trycloudflare.com
+https://api.trycloudflare.com
