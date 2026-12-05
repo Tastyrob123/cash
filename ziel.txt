@@ -1,1 +1,1 @@
-https://notre-favour-roy-any.trycloudflare.com
+https://api.trycloudflare.com
