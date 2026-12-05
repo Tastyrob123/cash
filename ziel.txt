@@ -1,1 +1,1 @@
-Binary file tunnel.log matches
+https://api.trycloudflare.com
