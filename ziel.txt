@@ -1,1 +1,1 @@
-https://sampling-additions-really-poison.trycloudflare.com
+https://api.trycloudflare.com
