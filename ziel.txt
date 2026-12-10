@@ -1,1 +1,1 @@
-https://room-height-gratis-widely.trycloudflare.com
+https://api.trycloudflare.com
