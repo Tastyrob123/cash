@@ -1,1 +1,1 @@
-https://starter-certification-convert-words.trycloudflare.com
+https://api.trycloudflare.com
